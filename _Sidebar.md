@@ -5,5 +5,6 @@
 - [[OpenBridge 0.1.0|OpenBridge-0.1.0]]
 
 **Project**
+- [[Use of AI in Hale development|Use-of-AI-in-Hale-development]]
 - [[Changelog|Changelog]]
 - [[Releasing|Releasing]]
