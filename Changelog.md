@@ -3,6 +3,26 @@ What changed in each OpenBridge release, newest first. The full notes of a relea
 
 ## Unreleased
 
+- **A first screen that says what to do next:** one card for OpenVitals, then Offline maps, Shared
+  data and Satellite data, each with how it stands: a download under way, a map OpenVitals does not
+  have yet, when the last satellite file was made, or what went wrong.
+- **Shared data has its own screen:** the 11 data groups are in one list, each allowed on its own.
+  Tap an allowed group to see its latest values, in words instead of raw rows. "Ask for all groups"
+  and "Read everything" are gone: no online service uses the groups yet, so none needs allowing.
+- **Satellite data has its own screen:** the same two switches with shorter texts. Who sees your IP
+  address stays in view, and what was checked opens with a tap. The first screen still says when
+  the last file was made, and why the predicted orbits failed.
+- **Maps:** a region opens in a sheet over the list, and has one card from its download until
+  OpenVitals has it. Back goes up a folder instead of leaving the maps, a long list can be searched,
+  and Delete asks first.
+- **VertMatch**, still off until VertMatch approves OpenBridge: the connection comes first, then the
+  training summary, then the workouts in short rows with one button each. What is sent can be read
+  before connecting, and how a send ended is said at the bottom of the screen.
+- **Four more languages:** Arabic, Brazilian Portuguese, Hebrew and Korean, so OpenBridge has every
+  language OpenVitals has.
+- **Fixes:** on a phone in Arabic, OpenBridge could not find BKG's daily file, which it uses when the
+  latest satellite data cannot be downloaded: it wrote the day in Arabic digits.
+
 ## 0.3.0 - 2026-12-25
 
 - **Satellite data for OpenWatch:** with "Satellite data for watches" on, when a Huawei watch asks
