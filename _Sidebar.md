@@ -9,4 +9,5 @@
 **Project**
 - [[Use of AI in Hale development|Use-of-AI-in-Hale-development]]
 - [[Changelog|Changelog]]
+- [[Google Play|Google-Play]]
 - [[Releasing|Releasing]]
